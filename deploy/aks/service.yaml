@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: mcp-enterprise-gateway
+  labels:
+    app: mcp-enterprise-gateway
+spec:
+  type: ClusterIP
+  selector:
+    app: mcp-enterprise-gateway
+  ports:
+    - name: http
+      port: 80
+      targetPort: http

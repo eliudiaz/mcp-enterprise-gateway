@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mcp-enterprise-gateway
+  labels:
+    app: mcp-enterprise-gateway
+data:
+  HOST: "0.0.0.0"
+  PORT: "8080"
+  PUBLIC_BASE_URL: "https://mcp.example.com"
+  ADAPTER: "demo-dms"
+  RATE_LIMIT_WINDOW_MS: "60000"
+  RATE_LIMIT_MAX: "60"
+  TOKEN_TTL_SECONDS: "3600"
+  LOG_LEVEL: "info"
